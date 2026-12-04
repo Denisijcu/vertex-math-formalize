@@ -1,0 +1,18 @@
+{
+  "challenge_module": "ComparatorChallenges.HypercubeRamseyLinear",
+  "solution_module": "VMF.F171.Statement",
+  "theorem_names": [
+    "VMF.F171.hypercube_ramsey_linear"
+  ],
+  "definition_names": [
+    "VMF.F171.cube",
+    "VMF.F171.Contains"
+  ],
+  "enable_nanoda": true,
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "vmf_family": "171"
+}

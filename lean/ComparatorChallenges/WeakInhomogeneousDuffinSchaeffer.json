@@ -1,0 +1,17 @@
+{
+  "challenge_module": "ComparatorChallenges.WeakInhomogeneousDuffinSchaeffer",
+  "solution_module": "VMF.F022.Statement",
+  "theorem_names": [
+    "VMF.F022.weak_inhomogeneous_duffin_schaeffer"
+  ],
+  "definition_names": [
+    "VMF.F022.distNearestInt"
+  ],
+  "enable_nanoda": true,
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "vmf_family": "022"
+}

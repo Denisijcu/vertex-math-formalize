@@ -9,7 +9,7 @@ familia,area,titulo_openai,estado_vmf
 016,Number theory,Zilber–Pink in abelian varieties and the Siegel threefold,sin-revisar
 018,Number theory,The Margulis–Platonov conjecture over global fields,sin-revisar
 019,Number theory,The local p-adic section conjecture and global consequences,sin-revisar
-022,Number theory,The weak inhomogeneous Duffin–Schaeffer conjecture,enunciado-viable
+022,Number theory,The weak inhomogeneous Duffin–Schaeffer conjecture,enunciado-compilado
 029,Number theory,Primitive roots for every admissible integer base,enunciado-compilado
 030,Number theory,Modularity of elliptic curves over imaginary quadratic fields,sin-revisar
 031,Number theory,Uchida’s conjecture for open homomorphisms of Galois groups,sin-revisar
@@ -58,7 +58,7 @@ familia,area,titulo_openai,estado_vmf
 154,Dynamical systems and ergodic theory,Pointwise multiple ergodic averages for mixing transformations,sin-revisar
 164,Combinatorics,Hindman’s finite sums and products conjecture,enunciado-compilado
 166,Combinatorics,The higher-dimensional Erdős distinct-distances conjecture,enunciado-viable
-171,Combinatorics,The hypercube Ramsey conjecture,enunciado-viable
+171,Combinatorics,The hypercube Ramsey conjecture,enunciado-compilado
 178,Combinatorics,Deterministic nonbipartite Ramanujan graphs in every fixed degree,viable-con-definiciones-propias
 193,Algebra,Serre’s intersection-multiplicity conjecture,sin-revisar
 200,Algebra,Eisenbud–Green–Harris and lex-plus-powers,sin-revisar

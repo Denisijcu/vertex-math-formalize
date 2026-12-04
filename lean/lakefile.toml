@@ -17,4 +17,5 @@ name = "VMF"
 name = "ComparatorChallenges"
 roots = ["ComparatorChallenges.ArtinNecessity", "ComparatorChallenges.ArtinPrimitiveRoots",
          "ComparatorChallenges.HindmanSumsProducts", "ComparatorChallenges.KuroshDivisionRing",
-         "ComparatorChallenges.SymmetricSignSingularity"]
+         "ComparatorChallenges.SymmetricSignSingularity",
+         "ComparatorChallenges.WeakInhomogeneousDuffinSchaeffer", "ComparatorChallenges.HypercubeRamseyLinear"]

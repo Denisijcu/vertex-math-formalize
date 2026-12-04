@@ -155,3 +155,21 @@ OpenAI sigue igual (nanoda 13.555).
 escogida por Denis: **Apache-2.0** (la misma que vertex-math-verify y openai/math): `LICENSE` con el texto oficial,
 `NOTICE` con el copyright de Denis Sánchez Leyva — Vertex Coders LLC, y una sección de licencia en los dos README.
 `.gitattributes` con LF para todo el texto (el aviso de CRLF de git al primer commit).
+- Subido (10:23): commit `d5149f0` en `github.com/Denisijcu/vertex-math-formalize`, 41 archivos. Comprobado con un clon
+  limpio: nada de `.lake` ni `resultados`, finales de línea LF, y `Necessity.lean` idéntico al de la PC.
+- Zulip (10:47): mensaje publicado en leanprover.zulipchat.com, canal *Machine Learning for Theorem Proving*,
+  tema "Lean statements for openai/math families with no Lean". Pide revisión de la fidelidad de los enunciados
+  y declara la ayuda de IA. LinkedIn queda para después de las primeras respuestas.
+- DEV (14:10): artículo publicado en dev.to/denisijcu ("Why do 128 of OpenAI's math families have no Lean?
+  I started writing the statements"), durante la Global Hack Week: Open Source de MLH.
+
+## Meta acordada (4 dic 2026)
+- Denis: llegar a **28 enunciados** (o los más fáciles de las 128 familias), a un ritmo de 2 o 3 nuevos por día.
+- Las verificaciones de vertex-math-verify las va haciendo Denis por su cuenta, poco a poco.
+- Estado hoy: 4 compilados (029, 164, 201, 239), 3 viables (022, 166, 171), 2 viables con definiciones propias
+  (004, 178), 1 revisado sin bases (001), 118 sin revisar.
+- 022 y 171 (14:40): enunciados escritos. 022 compila a la primera. 171 falló: en esta Mathlib `symm` y `loopless`
+  de `SimpleGraph` son las clases `Std.Symm`/`Std.Irrefl`, no funciones; corregido con constructores anónimos.
+  Fallo mío: escribí la forma antigua sin comprobarla.
+- 022 y 171 compilados (14:54): `lake build` completo, solo avisos de `sorry`. Los `decide` del cubo necesitaron el
+  lema `cube_adj` (la adyacencia guardada en el grafo no se ve al buscar `Decidable`). Van 6 de 28.
