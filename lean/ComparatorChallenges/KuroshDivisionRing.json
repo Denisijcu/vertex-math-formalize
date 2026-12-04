@@ -1,0 +1,15 @@
+{
+  "challenge_module": "ComparatorChallenges.KuroshDivisionRing",
+  "solution_module": "VMF.F201.Statement",
+  "theorem_names": [
+    "VMF.F201.kurosh_counterexample"
+  ],
+  "definition_names": [],
+  "enable_nanoda": true,
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "vmf_family": "201"
+}

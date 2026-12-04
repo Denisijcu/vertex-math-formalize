@@ -1,0 +1,17 @@
+{
+  "challenge_module": "ComparatorChallenges.ArtinNecessity",
+  "solution_module": "VMF.F029.Necessity",
+  "theorem_names": [
+    "VMF.F029.admissible_of_infinitely_many"
+  ],
+  "definition_names": [
+    "VMF.F029.Admissible"
+  ],
+  "enable_nanoda": true,
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "vmf_family": "029"
+}

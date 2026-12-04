@@ -1,0 +1,15 @@
+# Manuscrito del libro: nunca va al repo
+libro/
+
+# Lean / Lake
+.lake/
+lake-packages/
+
+# Python y entornos
+__pycache__/
+*.pyc
+.venv/
+
+# Logs y resultados locales
+logs/
+resultados/

@@ -1,0 +1,8 @@
+Vertex Math Formalize
+Copyright 2026 Denis Sánchez Leyva — Vertex Coders LLC
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This project refers to results, titles and manuscripts from OpenAI's openai/math
+repository (https://github.com/openai/math), licensed under the Apache License 2.0.
+docs/familias-sin-lean.csv contains family numbers, areas and titles taken from that
+repository. This project is not affiliated with or endorsed by OpenAI.

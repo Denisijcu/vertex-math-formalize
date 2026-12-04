@@ -1,0 +1,15 @@
+{
+  "challenge_module": "ComparatorChallenges.HindmanSumsProducts",
+  "solution_module": "VMF.F164.Statement",
+  "theorem_names": [
+    "VMF.F164.hindman_finite_sums_products"
+  ],
+  "definition_names": [],
+  "enable_nanoda": true,
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "vmf_family": "164"
+}

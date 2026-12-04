@@ -27,4 +27,6 @@ Starting. See [BITACORA.md](BITACORA.md).
 
 ## Attribution
 
-The results, titles and manuscripts belong to OpenAI's `openai/math` repository (Apache-2.0). See [NOTICE](NOTICE). This project is not affiliated with OpenAI.
+Copyright 2026 Denis Sánchez Leyva — Vertex Coders LLC. Licensed under the Apache License 2.0: see [LICENSE](LICENSE) and [NOTICE](NOTICE). If you reuse this work, keep the copyright and the NOTICE, and say what you changed.
+
+The results, titles and manuscripts belong to OpenAI's `openai/math` repository (Apache-2.0). This project is not affiliated with OpenAI.

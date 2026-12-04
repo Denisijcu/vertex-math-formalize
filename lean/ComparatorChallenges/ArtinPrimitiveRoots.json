@@ -1,0 +1,19 @@
+{
+  "challenge_module": "ComparatorChallenges.ArtinPrimitiveRoots",
+  "solution_module": "VMF.F029.Statement",
+  "theorem_names": [
+    "VMF.F029.artin_lower_bound",
+    "VMF.F029.artin_infinitely_many"
+  ],
+  "definition_names": [
+    "VMF.F029.Admissible",
+    "VMF.F029.primitiveRootPrimesIn"
+  ],
+  "enable_nanoda": true,
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "vmf_family": "029"
+}

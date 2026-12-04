@@ -1,0 +1,18 @@
+{
+  "challenge_module": "ComparatorChallenges.SymmetricSignSingularity",
+  "solution_module": "VMF.F239.Statement",
+  "theorem_names": [
+    "VMF.F239.singularity_rate"
+  ],
+  "definition_names": [
+    "VMF.F239.symSign",
+    "VMF.F239.singProb"
+  ],
+  "enable_nanoda": true,
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "vmf_family": "239"
+}
